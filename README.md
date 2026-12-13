@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd/Baron0224/makefun-wallet-yelp/rank.svg)](https://make.fun/bounty/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd/leaderboard)
 [![reward](https://make.fun/badge/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd/Baron0224/makefun-wallet-yelp/reward.svg)](https://make.fun/bounty/u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd)
 
-A wallet reviews its owner's spending: an $89 "work" keyboard bought at 2 a.m., six hours of "lol", and a gym app that renews itself.
+A wallet reviews its owner's spending: it still renews the plant-care app for plants that died in March.
 
 ## Run it
 
